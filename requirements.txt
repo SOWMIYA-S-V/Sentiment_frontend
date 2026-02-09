@@ -1,0 +1,6 @@
+flask
+flask-cors
+textblob
+beautifulsoup4
+requests
+gunicorn
